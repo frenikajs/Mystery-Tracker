@@ -1,0 +1,23 @@
+# ─── Secrets / local configuration ───────────────────────────────
+# Real credentials live here (MySQL + admin password). Never commit.
+# Copy configs/db.php.example to configs/db.php and fill it in.
+configs/db.php
+
+# ─── Local database (SQLite) ─────────────────────────────────────
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+
+# ─── Uploaded content (user/admin files) ─────────────────────────
+uploads/*
+!uploads/.gitkeep
+
+# ─── Claude Code / assistant files ───────────────────────────────
+CLAUDE.md
+.claude/
+
+# ─── OS / editor cruft ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*~

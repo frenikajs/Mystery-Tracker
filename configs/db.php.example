@@ -1,0 +1,24 @@
+<?php
+// ─── Storage mode ─────────────────────────────────────────────────────────────
+// Copy this file to configs/db.php and fill in real values.
+// configs/db.php is gitignored so credentials never get committed.
+//
+// 'sqlite' uses a local file — no MySQL needed, works out of the box.
+// Switch to 'mysql' and fill in the credentials below when you're ready.
+
+define('DB_MODE', 'sqlite');
+
+require_once __DIR__ . '/tables.php';
+require_once __DIR__ . '/columns.php';
+
+// SQLite file location (auto-created on first run)
+define('SQLITE_FILE', dirname(__DIR__) . '/database/cms.sqlite');
+
+// MySQL credentials (only used when DB_MODE = 'mysql')
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'your_database');
+define('DB_USER', 'your_user');
+define('DB_PASS', 'your_password');
+
+// Admin panel password — change this to something strong.
+define('ADMIN_PASSWORD', 'change-me');
