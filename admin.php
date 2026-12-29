@@ -40,8 +40,10 @@ function showLoginPage(string $error): void {
     <div class="card" style="margin-top:6rem; text-align:center; max-width:400px;">
         <h2 style="margin-bottom:1.5rem;">Admin Login</h2>
         <form method="POST" action="admin.php">
+            <?php /* No usernames here: this clipped field lets Safari match the saved password. */ ?>
+            <input type="text" name="username" value="admin" autocomplete="username" tabindex="-1" aria-hidden="true" style="position:absolute;width:1px;height:1px;min-height:0;margin:0;padding:0;border:0;overflow:hidden;clip-path:inset(50%);">
             <div class="form-field" style="margin-bottom:1rem;">
-                <input type="password" name="admin_pw" placeholder="Password" autofocus>
+                <input type="password" name="admin_pw" autocomplete="current-password" placeholder="Password" autofocus>
             </div>
             <button type="submit" name="admin_login" value="1">Login</button>
             <?php if ($error): ?>

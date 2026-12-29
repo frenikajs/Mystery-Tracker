@@ -2,11 +2,32 @@
 # Real credentials live here (MySQL + admin password). Never commit.
 # Copy configs/db.php.example to configs/db.php and fill it in.
 configs/db.php
+# Backups and variants of the config (db.php.bak, db.local.php, ...)
+configs/db.*
+configs/db-*
+!configs/db.php.example
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
 
 # ─── Local database (SQLite) ─────────────────────────────────────
-database/*.sqlite
-database/*.sqlite-wal
-database/*.sqlite-shm
+database/*
+!database/.gitkeep
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+
+# ─── Database dumps, backups and logs ────────────────────────────
+*.sql
+!setup.sql
+*.sql.gz
+*.bak
+*.log
 
 # ─── Uploaded content (user/admin files) ─────────────────────────
 uploads/*

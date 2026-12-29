@@ -47,7 +47,7 @@ None. No outbound calls, no MailerLite.
 
 ### Known quirks
 
-- **Live MySQL credentials are committed** in `configs/db.php`.
+- MySQL credentials and the admin password live in `configs/db.php`, which is gitignored. Copy `configs/db.php.example` to create it.
 - `admin.php` is one ~2,400-line file.
 
 **Timezone (2026-10-18, Registry_Spec.md §9.8).** `config.php` now sets **America/Chicago** (none was set before).
